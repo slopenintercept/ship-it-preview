@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#080B14">
-<meta name="description" content="Ship It Studio is a Windows video editor built for streamers. Download release 1.2.17.">
+<meta name="description" content="Ship It Studio is a video editor for Windows and Mac, built for streamers. Download release 1.2.18.">
 <title>Ship It Studio · download</title>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/product.css">
@@ -22,8 +22,8 @@
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B0C0D" stroke="#E8EAEA" stroke-opacity="0.3" stroke-width="1.6"/><path d="M36.9 13.6a3.2 3.2 0 0 0-5.4-1.6l-19 20.4A3.2 3.2 0 0 0 14.8 38h9.6l-3.3 12.4a3.2 3.2 0 0 0 5.4 1.6l19-20.4A3.2 3.2 0 0 0 43.2 26h-9.6z" fill="#E8EAEA"/></svg>
       <span>Ship It Studio</span>
     </a>
-    <span class="ver" data-dim>1.2.17 · Windows</span>
-    <a class="btn btn-ghost" data-dim href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.17/ShipItStudio-1.2.17-Setup.exe">Download</a>
+    <span class="ver" data-dim>1.2.18 · Windows · Mac</span>
+    <a class="btn btn-ghost" data-dim href="https://github.com/slopenintercept/ship-it-preview/releases/tag/v1.2.18">Download</a>
   </header>
 
   <main class="stage">
@@ -33,8 +33,11 @@
       <h1 id="h" data-dim><span>The stream is long.</span> <span>The highlight is short.</span></h1>
       <p class="lede" data-dim>Bring in your recordings, cut them on a real timeline, and export a reel for YouTube, TikTok or Shorts.</p>
       <div class="get" data-dim>
-        <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.17/ShipItStudio-1.2.17-Setup.exe">Download for Windows</a>
-        <p class="fine">ShipItStudio-1.2.17-Setup.exe · about 284 MB · Windows 10 or 11, 64-bit</p>
+        <div class="dl">
+          <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-Setup.exe">Download for Windows</a>
+          <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-mac-arm64.dmg">Download for Mac</a>
+        </div>
+        <p class="fine">ShipItStudio-1.2.18-Setup.exe · about 284 MB · Windows 10 or 11, 64-bit<br>ShipItStudio-1.2.18-mac-arm64.dmg · Apple Silicon, macOS 13 or later</p>
       </div>
       <dl class="facts" data-dim>
         <div><dt>exports</dt><dd>mp4 16:9 · 9:16 · mp3 · gif</dd></div>
@@ -88,20 +91,31 @@
       <h2 id="notes-t">Install notes</h2>
       <button class="close" type="button" id="close-notes" aria-label="Close install notes">close</button>
     </div>
+    <h3>Windows</h3>
     <ol class="steps">
-      <li><span>1</span><div>Download <code>ShipItStudio-1.2.17-Setup.exe</code>.</div></li>
+      <li><span>1</span><div>Download <code>ShipItStudio-1.2.18-Setup.exe</code>.</div></li>
       <li><span>2</span><div>Run it. It installs for your Windows account only and does not ask for admin.</div></li>
       <li><span>3</span><div>Open Ship It Studio from the Start menu and drop in your recordings.</div></li>
     </ol>
     <p class="warn">Windows SmartScreen will warn about the installer, because it is not signed yet. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+    <h3>Mac</h3>
+    <ol class="steps">
+      <li><span>1</span><div>Download <code>ShipItStudio-1.2.18-mac-arm64.dmg</code> and open it.</div></li>
+      <li><span>2</span><div>Drag Ship It Studio to Applications.</div></li>
+      <li><span>3</span><div>Open it from Applications and drop in your recordings.</div></li>
+    </ol>
+    <p class="warn">macOS will block the first open, because the app is not signed by Apple yet. Click <b>Done</b>, open <b>System Settings</b>, <b>Privacy &amp; Security</b>, choose <b>Open Anyway</b> and confirm with your password.</p>
     <h3>Requirements</h3>
     <dl class="req">
-      <dt>system</dt><dd>Windows 10 or 11, 64-bit</dd>
-      <dt>install</dt><dd>for your account only, no admin</dd>
-      <dt>exports</dt><dd>NVIDIA driver 570 or newer is optional; the processor is used otherwise</dd>
+      <dt>system</dt><dd>Windows 10 or 11, 64-bit<br>Mac with Apple Silicon, macOS 13 or later</dd>
+      <dt>install</dt><dd>Windows: for your account only, no admin</dd>
+      <dt>exports</dt><dd>On Windows, an NVIDIA driver 570 or newer is optional; the processor is used otherwise</dd>
       <dt>memory</dt><dd>With 8 GB or less, export at Original or 1440p for long 4K projects</dd>
     </dl>
-    <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.17/ShipItStudio-1.2.17-Setup.exe">Download for Windows</a>
+    <div class="dl">
+      <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-Setup.exe">Download for Windows</a>
+      <a class="btn btn-solid" href="https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-mac-arm64.dmg">Download for Mac</a>
+    </div>
   </div>
 </dialog>
 
