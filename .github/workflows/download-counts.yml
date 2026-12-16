@@ -1,0 +1,58 @@
+name: Download counts
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-counts
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Open the log branch
+        run: |
+          found=0
+          git ls-remote --exit-code --heads origin download-counts >/dev/null || found=$?
+          # Only exit code 2 means "no such branch"; anything else must not start a second history.
+          if [ "$found" = 0 ]; then
+            git fetch --depth=1 origin download-counts:refs/remotes/origin/download-counts
+            git worktree add -b download-counts "$RUNNER_TEMP/log" origin/download-counts
+          elif [ "$found" = 2 ]; then
+            git worktree add --orphan -b download-counts "$RUNNER_TEMP/log"
+          else
+            exit "$found"
+          fi
+
+      - name: Read the counts and write the summary
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .github/download-counts/count.mjs "$RUNNER_TEMP/log"
+
+      - name: Save
+        working-directory: ${{ runner.temp }}/log
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "chore: download counts for $(date -u +%F)"
+          if ! git push origin download-counts; then
+            # our-downloads.csv may have been edited on the site while this ran.
+            git pull --rebase origin download-counts
+            git push origin download-counts
+          fi
