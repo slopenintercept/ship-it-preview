@@ -9,9 +9,9 @@ reel and export the finished video.
 If a newer build is listed on the [Releases page](../../releases), take that one instead.
 
 - **[Download for Windows](https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-Setup.exe)**:
-  `ShipItStudio-1.2.18-Setup.exe`, for Windows 10 or 11, 64-bit.
+  `ShipItStudio-1.2.18-Setup.exe`, about 285 MB, for Windows 10 or 11, 64-bit.
 - **[Download for Mac](https://github.com/slopenintercept/ship-it-preview/releases/download/v1.2.18/ShipItStudio-1.2.18-mac-arm64.dmg)**:
-  `ShipItStudio-1.2.18-mac-arm64.dmg`, for Macs with Apple Silicon, macOS 13 or later.
+  `ShipItStudio-1.2.18-mac-arm64.dmg`, about 299 MB, for Macs with Apple Silicon, macOS 13 or later.
 
 The release page also has `ShipItStudio-1.2.18-mac-arm64.zip`. That one is for the Studio's own
 updater; you don't need it.
