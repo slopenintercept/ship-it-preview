@@ -1,0 +1,7 @@
+date,version,file,how_many,who,note
+2026-12-16,1.2.18,windows,1,release-check,evidence: download of the public link after publishing
+2026-12-16,1.2.18,mac,1,release-check,evidence: download of the public link after publishing
+2026-12-16,1.2.18,mac-update,1,release-check,evidence: download of the public link after publishing
+2026-12-16,1.2.18,windows,1,release-check,evidence: download through the button on the live page
+2026-12-16,1.2.18,mac,1,release-check,evidence: download through the button on the live page
+2026-12-16,1.2.17,windows,0,release-check,not subtracted: a 1-byte link check that GitHub may or may not have counted
