@@ -1,6 +1,6 @@
 # Ship It Studio downloads
 
-**About 12 downloads by other people so far**, as of Dec 16, 2026.
+**About 13 downloads by other people so far**, as of Dec 17, 2026.
 
 GitHub does not say who downloaded a file. "Other people" is GitHub's count minus the downloads of our own that are listed below, so it is an estimate: it still includes bots, repeat downloads, in-app updates, and any download of ours that nobody listed.
 
@@ -10,6 +10,7 @@ A day runs from one morning's reading (about 11:17 UTC) to the next, and is list
 
 | Day | Version | Windows | Mac |
 |---|---|---:|---:|
+| Dec 17, 2026 | 1.2.18 | 1 | 0 |
 | Dec 16, 2026 (everything before the log began) | 1.2.18 | 3 | 2 |
 | Dec 16, 2026 (everything before the log began) | 1.2.17 | 7 | 0 |
 
@@ -17,27 +18,27 @@ Mac is the .dmg and the in-app update .zip together.
 
 ## Each file
 
-This is the first reading, so there is no change to show yet.
+Changes are since the reading of Dec 16, 2026.
 
 | Version | File | Other people | Change | Ours | GitHub's total | Change |
 |---|---|---:|---:|---:|---:|---:|
-| 1.2.18 | Mac app (.dmg) | 1 | – | 2 | 3 | – |
-| 1.2.18 | Mac in-app update (.zip) | 1 | – | 1 | 2 | – |
-| 1.2.18 | Windows installer | 3 | – | 2 | 5 | – |
-| 1.2.17 | Windows installer | 7 | – | 0 | 7 | – |
-| **All** | | **12** | | **5** | **17** | |
+| 1.2.18 | Mac app (.dmg) | 1 | 0 | 3 | 4 | +1 |
+| 1.2.18 | Mac in-app update (.zip) | 1 | 0 | 2 | 3 | +1 |
+| 1.2.18 | Windows installer | 4 | +1 | 6 | 10 | +5 |
+| 1.2.17 | Windows installer | 7 | 0 | 1 | 8 | +1 |
+| **All** | | **13** | | **12** | **25** | |
 
 ## Our own downloads
 
 - By the owner: 0 listed.
-- Release checks: 5 listed.
+- Release checks: 12 listed.
 
 The list is [our-downloads.csv](our-downloads.csv), with a note on each line saying how it is known.
 
 To leave out another download of ours, add one line to the end of that file, for example:
 
 ```
-2026-12-16,1.2.18,windows,1,owner
+2026-12-17,1.2.18,windows,1,owner
 ```
 
 That is: date, version, file (`windows`, `mac` or `mac-update`), how many, and who (`owner` or `release-check`). A note can follow. This page updates on the next daily run, or right away from **Actions → Download counts → Run workflow**.
