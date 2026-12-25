@@ -1,6 +1,6 @@
 # Ship It Studio downloads
 
-**About 13 downloads by other people so far**, as of Dec 24, 2026.
+**About 13 downloads by other people so far**, as of Dec 25, 2026.
 
 GitHub does not say who downloaded a file. "Other people" is GitHub's count minus the downloads of our own that are listed below, so it is an estimate: it still includes bots, repeat downloads, in-app updates, and any download of ours that nobody listed.
 
@@ -10,6 +10,7 @@ A day runs from one morning's reading (about 11:17 UTC) to the next, and is list
 
 | Day | Version | Windows | Mac |
 |---|---|---:|---:|
+| Dec 25, 2026 | all | 0 | 0 |
 | Dec 24, 2026 | all | 0 | 0 |
 | Dec 23, 2026 | all | 0 | 0 |
 | Dec 22, 2026 | all | 0 | 0 |
@@ -25,7 +26,7 @@ Mac is the .dmg and the in-app update .zip together.
 
 ## Each file
 
-Changes are since the reading of Dec 23, 2026.
+Changes are since the reading of Dec 24, 2026.
 
 | Version | File | Other people | Change | Ours | GitHub's total | Change |
 |---|---|---:|---:|---:|---:|---:|
@@ -45,7 +46,7 @@ The list is [our-downloads.csv](our-downloads.csv), with a note on each line say
 To leave out another download of ours, add one line to the end of that file, for example:
 
 ```
-2026-12-24,1.2.18,windows,1,owner
+2026-12-25,1.2.18,windows,1,owner
 ```
 
 That is: date, version, file (`windows`, `mac` or `mac-update`), how many, and who (`owner` or `release-check`). A note can follow. This page updates on the next daily run, or right away from **Actions → Download counts → Run workflow**.
